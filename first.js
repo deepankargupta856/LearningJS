@@ -7,7 +7,7 @@ console.log("fullName - "+name
     + "\nage - "+ age
     + "\ncollege - " +college
     + "\nBelieve - "+ BELIF);
-
+// this is a comment 
 x = null;
 y = undefined;
 {
