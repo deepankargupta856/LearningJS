@@ -1,0 +1,14 @@
+h1{
+    color: red;
+    /* text-decoration: line-through; */
+    background-color: yellow;
+}
+
+body{
+    background-color: pink;
+}
+
+button{
+    background-color: black;
+    color: white;
+}
