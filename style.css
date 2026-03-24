@@ -12,3 +12,26 @@ button{
     background-color: black;
     color: white;
 }
+
+p {
+    font-style: italic;
+    /* background-color: lightblue; */
+    color: darkblue;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin: 10px;
+    background-color: rgb(25, 226, 159);
+    text-align: center;
+}
+
+.test{
+    height: 150px;
+    width: 120px;
+    border: 1px dotted black;
+    margin: 15px;
+    text-align: center;
+}
