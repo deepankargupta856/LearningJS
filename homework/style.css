@@ -1,0 +1,11 @@
+.para{
+    width: 300px;
+    background-color: pink;
+    color: red;
+}
+
+.newClass{
+    width: 200px;
+    /* background-color: red; */
+    color: blue; 
+}
